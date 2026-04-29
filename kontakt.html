@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Tanzatelier DEJAVÜ?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="index.html" class="nav-logo">Tanzatelier DEJAVÜ?</a>
+    <button class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="ueberdosis-freude.html">Überdosis Freude</a></li>
+      <li><a href="fotogalerie.html">Fotogalerie</a></li>
+      <li><a href="fruehere-projekte.html">Frühere Projekte</a></li>
+      <li><a href="dejavue.html">DEJAVUE?!</a></li>
+      <li><a href="tickets.html">Tickets</a></li>
+      <li><a href="fuer-sponsoren.html">Für Sponsoren</a></li>
+      <li><a href="goennerschaft.html">Gönnerschaft</a></li>
+      <li><a href="kontakt.html" class="active">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Kontakt</h1>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="two-col">
+
+        <div>
+          <h2>Schreiben Sie uns</h2>
+          <div class="divider"></div>
+          <form class="contact-form" action="mailto:Monika.Hugi@gmx.ch" method="get" enctype="text/plain">
+            <div class="form-group">
+              <label for="name">Name *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-Mail *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Betreff</label>
+              <input type="text" id="subject" name="subject">
+            </div>
+            <div class="form-group">
+              <label for="message">Nachricht *</label>
+              <textarea id="message" name="body" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark">Senden</button>
+          </form>
+        </div>
+
+        <div>
+          <h2>Direktkontakt</h2>
+          <div class="divider"></div>
+
+          <div class="info-box">
+            <h3>Monika Hugi</h3>
+            <h4>Choreografin &amp; Projektleiterin</h4>
+            <p style="margin-top:0.75rem;">
+              <a href="mailto:Monika.Hugi@gmx.ch" style="color:var(--gold);">Monika.Hugi@gmx.ch</a>
+            </p>
+          </div>
+
+          <div style="margin-top:2rem;">
+            <h3>Tanzatelier DEJAVÜ?</h3>
+            <div class="divider"></div>
+            <p>Wir freuen uns über Ihr Interesse – ob für Tickets, Sponsoring, Medienanfragen oder allgemeine Fragen.</p>
+            <p>Tanzatelier DEJAVÜ? ist in der Region Grenchen und Bern aktiv und bringt Tanz, Musik und Theater zusammen.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Impressum -->
+  <section class="section section--gray" id="impressum">
+    <div class="container">
+      <h2>Impressum &amp; Disclaimer</h2>
+      <div class="divider"></div>
+      <div style="max-width:720px;">
+        <h3 style="margin-bottom:0.75rem;">Haftungsausschluss</h3>
+        <p>Der Autor übernimmt keinerlei Gewähr hinsichtlich der inhaltlichen Richtigkeit, Genauigkeit, Aktualität, Zuverlässigkeit und Vollständigkeit der Informationen.</p>
+        <p>Haftungsansprüche gegen den Autor wegen Schäden materieller oder immaterieller Art, welche aus dem Zugriff oder der Nutzung bzw. Nichtnutzung der veröffentlichten Informationen, durch Missbrauch der Verbindung oder durch technische Störungen entstanden sind, werden ausgeschlossen.</p>
+        <p>Alle Angebote sind unverbindlich. Der Autor behält es sich ausdrücklich vor, Teile der Seiten oder das gesamte Angebot ohne gesonderte Ankündigung zu verändern, zu ergänzen, zu löschen oder die Veröffentlichung zeitweise oder endgültig einzustellen.</p>
+
+        <h3 style="margin-top:2rem; margin-bottom:0.75rem;">Haftung für Links</h3>
+        <p>Verweise und Links auf Webseiten Dritter liegen ausserhalb unseres Verantwortungsbereichs. Es wird jegliche Verantwortung für solche Webseiten abgelehnt. Der Zugriff und die Nutzung solcher Webseiten erfolgt auf eigene Gefahr des Nutzers.</p>
+
+        <h3 style="margin-top:2rem; margin-bottom:0.75rem;">Urheberrechte</h3>
+        <p>Die Urheber- und alle anderen Rechte an Inhalten, Bildern, Fotos oder anderen Dateien auf der Website gehören ausschliesslich Tanzatelier DEJAVÜ? oder den speziell genannten Rechtsinhabern. Für die Reproduktion jeglicher Elemente ist die schriftliche Zustimmung der Urheberrechtsträger im Voraus einzuholen.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><div class="footer-brand">Tanzatelier DEJAVÜ?</div></div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ueberdosis-freude.html">Überdosis Freude</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="kontakt.html#impressum">Impressum</a></li>
+      </ul>
+      <div class="footer-copy">© Tanzatelier DEJAVÜ? – Monika Hugi</div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fotogalerie – Tanzatelier DEJAVÜ?</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .gallery-grid { cursor: pointer; }
+    .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:999; align-items:center; justify-content:center; }
+    .lightbox.open { display:flex; }
+    .lightbox img { max-width:90vw; max-height:90vh; object-fit:contain; }
+    .lightbox-close { position:absolute; top:1.5rem; right:1.5rem; color:#fff; font-size:2rem; cursor:pointer; background:none; border:none; line-height:1; }
+  </style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="index.html" class="nav-logo">Tanzatelier DEJAVÜ?</a>
+    <button class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="ueberdosis-freude.html">Überdosis Freude</a></li>
+      <li><a href="fotogalerie.html" class="active">Fotogalerie</a></li>
+      <li><a href="fruehere-projekte.html">Frühere Projekte</a></li>
+      <li><a href="dejavue.html">DEJAVUE?!</a></li>
+      <li><a href="tickets.html">Tickets</a></li>
+      <li><a href="fuer-sponsoren.html">Für Sponsoren</a></li>
+      <li><a href="goennerschaft.html">Gönnerschaft</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <p class="hero-eyebrow" style="color:var(--gold);">Aufführungen · Backstage · Promotions-Shooting</p>
+      <h1>Fotogalerie</h1>
+      <p style="margin-top:0.5rem; color:var(--dark-gray);">
+        <a href="#auffuehrungen" style="color:var(--gold);">Aufführungen</a> ·
+        <a href="#backstage" style="color:var(--gold);">Backstage &amp; Probe</a> ·
+        <a href="#promo" style="color:var(--gold);">Promotions-Shooting</a>
+      </p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="gallery-section" id="auffuehrungen">
+        <h2>Aufführungen</h2>
+        <p class="sub">Überdosis Freude · September 2018</p>
+        <div class="gallery-grid">
+          <img src="images/i7a968969a1acbe71.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i31b90580845357fc.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8a8279f5b9f784c6.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iaad2dc317e61b646.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i45575bfd92d4d208.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i276d21941b96ca6a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i2d75a0f3af64b9df.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i944207fd25554ace.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i23863d000bedf1e2.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ieb69e84e4a670df2.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8423dfedba27a7e2.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i61bd03682483ed02.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i726f0f26a1723870.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ifbfe502f878d4352.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i14a03173434af5a4.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i446449f3a3658922.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibb3457ac772ee670.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/icdada92fe3acae30.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iede1786835a074ac.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibc2d9631b430bd01.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i2e37be5c3273c67d.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i0d4c1b8d2abb6e03.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ica704bee6caffdea.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ida51cff31b7947e7.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i5202a12c6f5142ed.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i4066a5b79ad9bf88.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie49ad71055f8502f.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i7b03a9564523016f.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i9be4f990c303a64e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i81d7b1d990ca5c4b.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i17e98812d9d805e3.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i58a6866c37d4e3c4.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/idb2a7bad690b6c5c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i6257237a3c1dabf5.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i88b537f1cd052c35.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i5e8bc17e71554d0b.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i7d6125617987c4c3.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i79474a5fe2f98ad5.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibaab991dec3c319c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i938939c62a8e24c4.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ib071d6f54bf82eec.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i350786c7e93288ea.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if10e66d3e89b874a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i4922ce17e2bcaf72.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i7c5e9d74e62dd276.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i0ac56a197579735a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iabe7bb1e0aa0c463.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i79839f6c821f885a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ia6dd9e45653f5301.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/icda2df7168132629.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ib073d09afd7b1183.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie3ec4750f8ebd7e5.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iff44a485b6f41472.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i425c18179c1ec1c6.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i2c1c6c55f77b1543.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id425e62379aff450.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ieadc674f504fb65c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i9d7067eef533429a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i462e2b4e014de266.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i2e4577bed7e4861c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i43809b27059be857.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i0317ee2aeee20bde.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/icae5b9acd4e43262.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ic29ed864bd1da77d.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ic4bfa3f4dbe929c9.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iebdf3609ee8ee4c8.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i98cd3362a38ea55b.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i215fac8d01e9282e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ic491f7c42a2644d3.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i696d7f30a49eb609.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/icbf55497589a83d9.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i7ec6e617660f5274.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i59959ef8d7254315.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ib011371d55c19109.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id21d77be811be91d.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i1af3ca4369f7fa73.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/idd9060ffbf22a59e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i66f4f94aeb5b2c8a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id7a02b98810b19b5.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i74d589600e6e1bff.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibd3fefdfd97356b5.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i30185a745c3d0db7.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id8ed2aaeb1c3d170.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i90d904764bfcce93.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iba1a30db9586fcb4.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id4ad65d79db5c7ed.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i5c201d5b488d4126.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i4661f2319f7d26c3.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibe4d75523aab0af1.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i9723a4cbe3d3b375.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i4c0941bf3e5c2b30.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ic7c65873c6a8e09b.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i7838d42211bce8d4.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/icad79f6d0d6a101a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i7924e799d1638999.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if486f82e483030da.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i0c578c1ce7c7d945.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i9537d7c44c67a393.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id86571698a9ce498.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i6d85dbebe51077af.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+
+      <div class="gallery-section" id="backstage">
+        <h2>Backstage &amp; Probe</h2>
+        <p class="sub">Überdosis Freude · 2018</p>
+        <div class="gallery-grid">
+          <img src="images/idda4d47b98c2247f.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i7429130f1a48dd91.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibcd6b5b83ef6ac7e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ib7abe32befea5d81.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i6375a534f777933e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i29bae92933678212.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i84dcadf99a7c1fc1.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iffedf13081ef3558.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8efb3ae0fafd1cf2.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id693516aa18815e6.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i5a958e5a96faf383.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if57750f7243c11c7.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i69ebd7c3b0128c9e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i915690000eab82d0.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie0c46e9244b5ebe3.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i1f8a3b31488f206d.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id5545b23fbf2d91e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i368f7e30f467fa97.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ia63a94d353d70645.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i28a034e6944f074f.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+
+      <div class="gallery-section" id="promo">
+        <h2>Promotions-Shooting</h2>
+        <p class="sub">Überdosis Freude · 2018</p>
+        <div class="gallery-grid">
+          <img src="images/i962f9e43f2dce79e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i0a064d07abaeefd6.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie20c9038a6213fb1.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i0ff83b4b8462643b.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibcff99ae56255728.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i64488eed3406a923.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i34906f0653d6887c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id7fd61a4ce1f11be.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/icae8ceacaf34d479.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i516bb6aa9548111f.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i0714104023e4f352.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ic2505784e259eac5.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ib1f5ead04a61593a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ic31ee4a795f48c99.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i9cd66559a0d8e13c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i956317ac29ca8f6e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if62139a793d5d135.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if31d7a63703a7357.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8f8325b17428da94.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i98299a0afd5c1586.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibb5ba749cce8dd5a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/idc37fa7de07316b9.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i558ed75e00a716ff.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8b9e878ad05af66a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie5fdc0445a5ece14.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ida94a6c31f8b953e.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i553af35fcf9a709c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i73a2fc068cf81336.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i523170499164ea17.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i0ca6fb553b5c4400.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i3b90b15986f072e1.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/icebc963830f0c0cf.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if23ec2794c8cb6be.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ic5b280a9be6c4044.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ice297586b66bc4fe.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i978f8fb5a1bbfc9c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i3c7bed1243cf0d1b.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie64a6c8b0bd018aa.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iffd2e28557375f1d.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8c1744f04f555fed.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i960d14aa09fdba23.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i861b4b4fa801b179.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iad2b6dc891436fd4.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if5bb3555ce532bfb.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iad465d733cdedd73.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/idea6419015ae3e2a.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ide9b9baefd7c8572.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8f9c00d05d0d3601.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i26b38261c85ef5cb.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i9cf8af5f47c9d97c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i119d1a7fb5f44018.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie218b4e0982c8943.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i867e7395997b0bb8.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i6c4a1e3a5769eca7.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i1909d4b8784afabc.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if85b808cb56bbc5f.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i5b5df0e7baaecfd3.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ibadc53b4afb051c8.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie4ef3e848fe8b9b9.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i718f85619d444c4c.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8aef3e4cd39978bd.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i66c1b7cca0ee30c2.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i8363c15aaf1544bb.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ia350c666d5a8d5c5.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i346bb0c09bb4b602.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iede01a2d68db7bda.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ib90ec809d077975f.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ide35ea69080739e3.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if984217a5cddf131.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id531a2115e7aa154.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i256f2c610802a931.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iba72470884695ce8.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie3d64496700cb7b3.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/idd98f6d73e0c3568.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ib0a2decbf138f4f2.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ia96c92b8f9641a60.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ia2d617c86ad474cf.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ifb326b95efa88d12.jpg" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i68457d11b4708115.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie998ed95489e90e7.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/id0696121bcbb7912.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/if49068c8fa031150.gif" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iefe814dab3808e5d.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i95f1d5f765aa2d4a.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ie5b3b9225e53eaa7.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i426ad762057b2436.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i7c334e4248193dad.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i2d402acea0adfa25.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i94dfdca2bb4a2d10.gif" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/i9f42f8790816aa15.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/iad259663d88243fa.png" alt="" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="images/ife427c99e18e848d.gif" alt="" loading="lazy" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">×</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><div class="footer-brand">Tanzatelier DEJAVÜ?</div></div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ueberdosis-freude.html">Überdosis Freude</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+      <div class="footer-copy">© Tanzatelier DEJAVÜ? – Monika Hugi</div>
+    </div>
+  </footer>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+  </script>
+
+</body>
+</html>
